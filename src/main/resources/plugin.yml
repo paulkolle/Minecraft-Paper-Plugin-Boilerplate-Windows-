@@ -1,0 +1,10 @@
+# CHANGE THIS TO YOUR PLUGIN NAME
+name: PluginName
+version: "1.0-SNAPSHOT"
+# CHANGE THIS TO YOUR MAIN CLASS PATH
+main: io.paulkolle.testproject.TemplatePlugin
+api-version: "1.21"
+# commands:
+#   example:
+#     description: Example command
+#     usage: /example
